@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Peach — Clon de Apple Music para Android</title>
+  <meta name="description" content="Peach es el clon de Apple Music para Android: música en la nube, letras en vivo, Canvas y personalización Liquid Glass. Gratis.">
+  <meta property="og:title" content="Peach — Clon de Apple Music para Android">
+  <meta property="og:description" content="Música en la nube, letras en vivo, Canvas y personalización total en un reproductor rápido para Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://innertify.cloud/">
+  <meta property="og:image" content="https://innertify.cloud/assets/shots/player.jpg">
+  <link rel="icon" type="image/png" href="assets/peach-icon.png">
+  <link rel="apple-touch-icon" href="assets/peach-icon.png">
+  <link rel="stylesheet" href="styles.css?v=27">
+  <script src="script.js?v=27" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Peach, inicio">
+        <img src="assets/peach-mark.png" alt="" class="brand-mark">
+        <span class="brand-name">Peach</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#experience">Experiencia</a>
+        <a href="#discover">Para ti</a>
+        <a href="#letras">Letras</a>
+        <a href="#cristal">Cristal</a>
+        <a href="#download">Descargar</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="nav-os">Android</span>
+        <a class="nav-cta" href="#download">Descargar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Clon de Apple Music · Android</p>
+          <h1 class="reveal">Clon de Apple Music.<br><span class="dim">En la nube.<br>A tu manera.</span></h1>
+          <p class="hero-lead reveal">La experiencia de Apple Music en tu Android: integración de música en la nube, letras en vivo, Canvas, Discord y personalización total con una interfaz Liquid Glass que se adapta a tu estilo.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#download">
+              Descargar Peach
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4-4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#experience">Ver funciones</a>
+          </div>
+          <p class="hero-meta reveal">Gratis · Android 8.0+ · APK oficial · v1.0.0 Alpha</p>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="device-stage" id="deviceStage" data-tilt>
+            <div class="device device-left" aria-hidden="true">
+              <img src="assets/shots/home.jpg" alt="">
+            </div>
+            <div class="device device-right" aria-hidden="true">
+              <img src="assets/shots/cristal.jpg" alt="">
+            </div>
+            <div class="device device-main">
+              <img src="assets/shots/player.jpg" alt="Reproductor de Peach mostrando la canción Slow Dancing in the Dark" width="478" height="1032">
+            </div>
+          </div>
+          <p class="phone-caption">Capturas reales de Peach en Android</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="artist-strip" aria-label="Artistas reconocidos en Peach">
+      <div class="artist-marquee" id="artistMarquee" role="list"></div>
+    </div>
+
+    <section class="presenters" aria-label="Créditos de Peach">
+      <div class="presenters-inner">
+        <div class="presenter presenter-person">
+          <span class="presenter-label">Desarrollado por:</span>
+          <span class="person-line">
+            <img src="assets/leo-avatar.jpg" alt="Leo" class="person-avatar" width="28" height="28">
+            <span class="person-name">Leo</span>
+          </span>
+        </div>
+        <span class="presenter-divider" aria-hidden="true"></span>
+        <div class="presenter">
+          <span class="presenter-label">Presentado por:</span>
+          <img src="assets/innertify-banner.png" alt="Innertify" class="presenter-banner innertify-banner">
+        </div>
+        <span class="presenter-divider" aria-hidden="true"></span>
+        <div class="presenter">
+          <span class="presenter-label">Proveído por:</span>
+          <img src="assets/nexus-banner.png" alt="Nexus Studios" class="presenter-banner nexus-banner">
+        </div>
+        <span class="presenter-divider" aria-hidden="true"></span>
+        <div class="presenter presenter-person">
+          <span class="presenter-label">Contribuidor:</span>
+          <span class="person-line">
+            <img src="assets/draken-avatar.jpg" alt="Draken" class="person-avatar" width="28" height="28">
+            <span class="person-name">Draken</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-head reveal">
+        <p class="eyebrow">La experiencia</p>
+        <h2>Todo lo que te gusta.<br><span class="dim">Nada que estorbe.</span></h2>
+        <p class="section-lead">Peach toma lo mejor de los reproductores modernos y lo reúne en una interfaz que se siente rápida, limpia y completamente tuya.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card reveal">
+          <div class="card-copy">
+            <span class="card-kicker">01 · Diseño</span>
+            <h3>Liquid Glass</h3>
+            <p>Cristal real con desenfoque, vibrancia, reflejos y un tinte que puedes cambiar al instante.</p>
+          </div>
+          <div class="shot-frame"><img src="assets/shots/cristal.jpg" alt="Ajustes de Cristal con desenfoque, vibrancia y tinte en Peach" loading="lazy"></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-copy">
+            <span class="card-kicker">02 · Inicio</span>
+            <h3>FYP que cambia contigo</h3>
+            <p>Un inicio que aprende de lo que escuchas. Tarjetas, mezclas y descubrimientos que se renuevan cada vez que vuelves.</p>
+          </div>
+          <div class="shot-frame"><img src="assets/shots/home.jpg" alt="Inicio de Peach con las tarjetas Para ti y la sección FYP" loading="lazy"></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-copy">
+            <span class="card-kicker">03 · Explorar</span>
+            <h3>Descubre algo nuevo</h3>
+            <p>Categorías, playlists y tendencias en una portada que se reordena y se renueva con cada visita.</p>
+          </div>
+          <div class="shot-frame"><img src="assets/shots/explore.jpg" alt="Pantalla Explorar de Peach" loading="lazy"></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-copy">
+            <span class="card-kicker">04 · Reproductor</span>
+            <h3>Todo a un toque</h3>
+            <p>Letras flotantes, cola, descargas, temporizador y playlists desde un mismo menú.</p>
+          </div>
+          <div class="shot-frame"><img src="assets/shots/options.jpg" alt="Menú Más opciones del reproductor de Peach con descargas, letras flotantes y cola" loading="lazy"></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-copy">
+            <span class="card-kicker">05 · Plugins</span>
+            <h3>Discord Rich Presence</h3>
+            <p>Comparte lo que estás escuchando en Discord con portada, progreso y controles desde Peach.</p>
+          </div>
+          <div class="shot-frame"><img src="assets/shots/plugins.jpg" alt="Ajustes de Plugins con Discord Rich Presence conectado" loading="lazy"></div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-copy">
+            <span class="card-kicker">06 · Personalización</span>
+            <h3>Color del tema</h3>
+            <p>Elige el color del tema, la opacidad y el acabado del cristal. Peach se tiñe a tu gusto en tiempo real.</p>
+          </div>
+          <div class="shot-frame"><img src="assets/shots/color_picker.jpg" alt="Selector de color del tema en Peach" loading="lazy"></div>
+        </article>
+      </div>
+
+      <div class="engine" id="engine">
+        <div class="engine-head reveal">
+          <h2>Ingeniería que se siente.</h2>
+          <p class="section-lead">El cristal se renderiza con Glasmio 0.1.6 sobre Jetpack Compose —blur, refracción AGSL y tinte HDR—; el movimiento, el audio y los plugins están construidos sobre componentes nativos de código abierto.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section discover" id="discover">
+      <div class="discover-copy reveal">
+        <p class="eyebrow">Un inicio vivo</p>
+        <h2>Un inicio que<br><span class="dim">nunca es igual.</span></h2>
+        <p class="section-lead">Peach combina tu historial, radios personales y descubrimiento en tiempo real para que cada visita tenga algo nuevo que escuchar.</p>
+        <ul class="feature-list">
+          <li><span>01</span><div><strong>Mezclas desde tu historial</strong><p>Radios personales nacidas de lo que más escuchas.</p></div></li>
+          <li><span>02</span><div><strong>Radar de playlists</strong><p>Listas que se renuevan y se adaptan a tu momento.</p></div></li>
+          <li><span>03</span><div><strong>Descubrimiento diario</strong><p>Canciones nuevas, tendencias y artistas que quizá no conocías.</p></div></li>
+        </ul>
+      </div>
+      <div class="discover-visual reveal" data-tilt>
+        <div class="device device-back">
+          <img src="assets/shots/explore.jpg" alt="Explorar categorías y playlists en Peach" loading="lazy">
+        </div>
+        <div class="device device-front">
+          <img src="assets/shots/home.jpg" alt="Inicio de Peach con recomendaciones personalizadas y FYP" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section lyrics" id="letras">
+      <div class="lyrics-copy reveal">
+        <p class="eyebrow">Letras</p>
+        <h2>Cada palabra,<br><span class="dim">a tiempo.</span></h2>
+        <p class="section-lead">Letras sincronizadas palabra por palabra, con resaltado tipo karaoke y traducción automática entre español e inglés.</p>
+        <div class="chip-row">
+          <span>Karaoke</span>
+          <span>ES ↔ EN</span>
+          <span>Fuentes múltiples</span>
+        </div>
+      </div>
+      <div class="lyrics-visual reveal" data-tilt>
+        <div class="device device-front">
+          <img src="assets/shots/lyrics.jpg" alt="Letras sincronizadas con traducción en Peach" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section personalization" id="cristal">
+      <div class="personalization-visual reveal" data-tilt>
+        <div class="device device-front">
+          <img src="assets/shots/cristal.jpg" alt="Personalización de Cristal: desenfoque, vibrancia, tinte e intensidad" loading="lazy">
+        </div>
+        <div class="device device-back">
+          <img src="assets/shots/color_picker.jpg" alt="Selector de color personalizado de Peach" loading="lazy">
+        </div>
+      </div>
+      <div class="personalization-copy reveal">
+        <p class="eyebrow">Personalización</p>
+        <h2>Cristal que se tiñe<br><span class="dim">a tu manera.</span></h2>
+        <p class="section-lead">Elige el color del tema y ajusta el tinte, su intensidad, la opacidad de la película, la difusión, los bordes y la luz del cristal. Todo en tiempo real.</p>
+        <div class="chip-row">
+          <span>Color del tema</span>
+          <span>Tinte</span>
+          <span>Bordes</span>
+          <span>Vidrio iOS 27</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section specs-section" id="specs">
+      <div class="section-head reveal">
+        <p class="eyebrow">En detalle</p>
+        <h2>Pequeño en el bolsillo.<br><span class="dim">Grande en todo lo demás.</span></h2>
+      </div>
+      <div class="specs-grid">
+        <div class="spec reveal"><span class="spec-num">01</span><h3>Música en la nube</h3><p>Streaming directo, búsqueda instantánea y reproducción rápida.</p></div>
+        <div class="spec reveal"><span class="spec-num">02</span><h3>Liquid Glass</h3><p>Materiales nativos y personalización completa del cristal.</p></div>
+        <div class="spec reveal"><span class="spec-num">03</span><h3>Canvas</h3><p>Vídeos de Spotify integrados en el reproductor.</p></div>
+        <div class="spec reveal"><span class="spec-num">04</span><h3>Multi-dispositivo</h3><p>Vertical, horizontal y pantallas grandes sin perder el ritmo.</p></div>
+      </div>
+    </section>
+
+    <section class="download" id="download">
+      <div class="download-inner reveal">
+        <img class="download-icon" src="assets/peach-mark.png" alt="Peach">
+        <p class="eyebrow">Disponible ahora</p>
+        <h2>Lleva Peach contigo.</h2>
+        <p class="download-lead">El clon de Apple Music para Android, gratis. Música en la nube, personalización total y todas las funciones dentro de un solo APK.</p>
+        <div class="download-actions">
+          <a class="btn btn-primary btn-large" href="Peach.apk" download>
+            Descargar Peach
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4-4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost btn-large btn-discord" href="https://discord.gg/jXnTFMD4B" target="_blank" rel="noopener">
+            <svg class="discord-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.17 14.17 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.873-.892.077.077 0 0 1-.007-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.011 14.18 14.18 0 0 0 12.061 0 .074.074 0 0 1 .079.01c.12.098.246.198.373.292a.077.077 0 0 1-.007.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.055c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.029ZM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/></svg>
+            Unirse a Nexus
+          </a>
+        </div>
+        <p class="download-meta">Android 8.0 o superior · APK firmado · v1.0.0</p>
+        <div class="steps">
+          <div class="step"><span>01</span><p>Descarga el APK.</p></div>
+          <div class="step"><span>02</span><p>Permite la instalación desde el navegador.</p></div>
+          <div class="step"><span>03</span><p>Abre Peach y empieza a escuchar.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Peach, inicio">
+          <img src="assets/peach-mark.png" alt="" class="brand-mark">
+          <span class="brand-name">Peach</span>
+        </a>
+        <p>Música sin fricción, hecha con cuidado para Android.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <span class="footer-title">Explorar</span>
+          <a href="#experience">Experiencia</a>
+          <a href="#engine">Tecnología</a>
+          <a href="#discover">Para ti</a>
+          <a href="#letras">Letras</a>
+          <a href="#cristal">Cristal</a>
+          <a href="#download">Descargar</a>
+        </div>
+        <div>
+          <span class="footer-title">Comunidad</span>
+          <a href="https://discord.gg/jXnTFMD4B" target="_blank" rel="noopener">Discord</a>
+          <a href="https://github.com/Leo-commitsz/DieGo" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.instagram.com/unapersona94012/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.tiktok.com/@ogeidelo" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Peach</span>
+      <span class="footer-credits">Presentado por <img src="assets/innertify-banner.png" alt="Innertify" class="footer-logo innertify-logo"> · Proveído por <img src="assets/nexus-studios.png" alt="Nexus Studios" class="footer-logo nexus-logo"> · Desarrollado por Leo · Contribuidor: Draken</span>
+    </div>
+  </footer>
+</body>
+</html>
