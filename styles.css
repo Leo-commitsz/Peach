@@ -213,13 +213,12 @@ h1 { margin: 0; font-size: clamp(48px, 4.9vw, 68px); line-height: 1.02; letter-s
 .download-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
 .btn-large { min-height: 54px; padding: 0 26px; font-size: 15px; }
 .btn[aria-busy="true"] { opacity: .72; pointer-events: none; }
-.download-counter { display: inline-flex; align-items: center; gap: 8px; margin: 18px 0 0; padding: 7px 13px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--muted); font-size: 12px; line-height: 1; letter-spacing: -.01em; }
-.download-counter[hidden] { display: none; }
-.download-counter strong { color: var(--ink); font-size: 13px; font-weight: 650; font-variant-numeric: tabular-nums; }
-.counter-dot { width: 6px; height: 6px; border-radius: 50%; background: #32d74b; flex: none; }
-.download-counter.is-unavailable .counter-dot { background: var(--subtle); }
-.download-counter + .download-meta { margin-top: 12px; }
-.download-meta { margin: 17px 0 0; font-size: 11px; color: var(--subtle); }
+.download-footer { display: flex; flex-direction: column; align-items: center; gap: 9px; margin-top: 20px; }
+.download-counter { display: inline-flex; align-items: baseline; gap: 7px; margin: 0; padding: 0; color: var(--subtle); font-size: 11px; line-height: 1; }
+.download-counter strong { color: var(--ink); font-size: 15px; font-weight: 650; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.download-counter span { font-family: var(--mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); }
+.download-counter.is-unavailable strong { color: var(--subtle); }
+.download-meta { margin: 0; font-size: 11px; color: var(--subtle); }
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; margin-top: 52px; text-align: left; border-top: 1px solid var(--line); padding-top: 24px; }
 .step { padding-right: 22px; }
 .step + .step { border-left: 1px solid var(--line); padding-left: 22px; }
@@ -324,7 +323,8 @@ h1 { margin: 0; font-size: clamp(48px, 4.9vw, 68px); line-height: 1.02; letter-s
   .download-lead { font-size: 15px; }
   .download-actions { width: 100%; }
   .download-actions .btn { width: 100%; }
-  .download-counter { font-size: 11px; padding: 7px 11px; }
+  .download-counter strong { font-size: 14px; }
+  .download-counter span { font-size: 9px; letter-spacing: .08em; }
   .footer-inner { gap: 28px; }
   .footer-cols { gap: 34px; }
   .footer-bottom { flex-direction: column; gap: 10px; }
