@@ -117,7 +117,7 @@
     downloadCount.textContent = new Intl.NumberFormat("es-ES").format(count);
     downloadCountLabel.textContent = count === 1 ? "descarga verificada" : "descargas verificadas";
     downloadCounter.dataset.count = String(count);
-    downloadCounter.hidden = false;
+    downloadCounter.classList.remove("is-unavailable");
     return true;
   };
 
@@ -138,7 +138,13 @@
         }
         renderDownloadCount(data.count);
       })
-      .catch(() => {})
+      .catch(() => {
+        if (!downloadCounter.dataset.count) {
+          downloadCounter.classList.add("is-unavailable");
+          downloadCount.textContent = "—";
+          downloadCountLabel.textContent = "contador no disponible";
+        }
+      })
       .finally(() => { downloadCountRequest = null; });
     return downloadCountRequest;
   };
