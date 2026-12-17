@@ -260,7 +260,7 @@
         <h2>Lleva Peach contigo.</h2>
         <p class="download-lead">El clon de Apple Music para Android, gratis. Música en la nube, personalización total y todas las funciones dentro de un solo APK.</p>
         <div class="download-actions">
-          <a class="btn btn-primary btn-large" href="Peach.apk" download>
+          <a class="btn btn-primary btn-large" id="downloadApk" href="Peach.apk" download>
             Descargar Peach
             <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v10m0 0 4-4m-4 4-4-4M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
@@ -269,6 +269,11 @@
             Unirse a Nexus
           </a>
         </div>
+        <p class="download-counter" id="downloadCounter" data-api="https://api.innertify.cloud:25571" hidden aria-live="polite">
+          <span class="counter-dot" aria-hidden="true"></span>
+          <strong id="downloadCount">0</strong>
+          <span id="downloadCountLabel">descargas verificadas</span>
+        </p>
         <p class="download-meta">Android 8.0 o superior · APK firmado · v1.0.0</p>
         <div class="steps">
           <div class="step"><span>01</span><p>Descarga el APK.</p></div>

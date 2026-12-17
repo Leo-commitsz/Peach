@@ -103,6 +103,84 @@
       });
   }
 
+  /* Verified download counter */
+  const downloadCounter = document.getElementById("downloadCounter");
+  const downloadCount = document.getElementById("downloadCount");
+  const downloadCountLabel = document.getElementById("downloadCountLabel");
+  const downloadLink = document.getElementById("downloadApk");
+  const downloadApi = ((downloadCounter && downloadCounter.dataset.api) || window.PEACH_API_BASE || "https://api.innertify.cloud:25571").replace(/\/+$/, "");
+  let downloadCountRequest = null;
+
+  const renderDownloadCount = (value) => {
+    const count = Number(value);
+    if (!Number.isInteger(count) || count < 0) return false;
+    downloadCount.textContent = new Intl.NumberFormat("es-ES").format(count);
+    downloadCountLabel.textContent = count === 1 ? "descarga verificada" : "descargas verificadas";
+    downloadCounter.dataset.count = String(count);
+    downloadCounter.hidden = false;
+    return true;
+  };
+
+  const loadDownloadCount = () => {
+    if (!downloadCounter || !downloadCount || !downloadCountLabel) return Promise.resolve();
+    if (downloadCountRequest) return downloadCountRequest;
+    downloadCountRequest = fetch(`${downloadApi}/api/peach/downloads`, {
+      headers: { Accept: "application/json" },
+      cache: "no-store"
+    })
+      .then((response) => {
+        if (!response.ok) throw new Error(`downloads ${response.status}`);
+        return response.json();
+      })
+      .then((data) => {
+        if (!data || typeof data.count !== "number" || !Number.isFinite(data.count) || data.count < 0) {
+          throw new Error("invalid download count");
+        }
+        renderDownloadCount(data.count);
+      })
+      .catch(() => {})
+      .finally(() => { downloadCountRequest = null; });
+    return downloadCountRequest;
+  };
+
+  if (downloadCounter && downloadCount && downloadCountLabel) {
+    loadDownloadCount();
+    window.addEventListener("focus", loadDownloadCount);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") loadDownloadCount();
+    });
+  }
+
+  if (downloadLink) {
+    downloadLink.addEventListener("click", async (event) => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (downloadLink.dataset.preparing === "1") return;
+      downloadLink.dataset.preparing = "1";
+      downloadLink.setAttribute("aria-busy", "true");
+      try {
+        const response = await fetch(`${downloadApi}/api/peach/downloads/token`, {
+          method: "POST",
+          mode: "cors",
+          credentials: "omit",
+          headers: { Accept: "application/json" }
+        });
+        if (!response.ok) throw new Error(`download token ${response.status}`);
+        const payload = await response.json();
+        if (!payload || typeof payload.url !== "string" || !payload.url) throw new Error("missing download url");
+        [2500, 6000, 12000, 25000, 45000].forEach((delay) => setTimeout(loadDownloadCount, delay));
+        window.location.assign(payload.url);
+      } catch (error) {
+        window.location.assign(downloadLink.getAttribute("href") || "Peach.apk");
+      } finally {
+        setTimeout(() => {
+          delete downloadLink.dataset.preparing;
+          downloadLink.removeAttribute("aria-busy");
+        }, 2500);
+      }
+    });
+  }
+
   /* Scroll progress and active nav link */
   const progress = document.getElementById("scrollProgress");
   const navLinks = Array.from(document.querySelectorAll(".nav-links a[href^='#']"));
