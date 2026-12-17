@@ -115,7 +115,7 @@
     const count = Number(value);
     if (!Number.isInteger(count) || count < 0) return false;
     downloadCount.textContent = new Intl.NumberFormat("es-ES").format(count);
-    downloadCountLabel.textContent = count === 1 ? "descarga verificada" : "descargas verificadas";
+    downloadCountLabel.textContent = count === 1 ? "descarga" : "descargas";
     downloadCounter.dataset.count = String(count);
     downloadCounter.classList.remove("is-unavailable");
     return true;
